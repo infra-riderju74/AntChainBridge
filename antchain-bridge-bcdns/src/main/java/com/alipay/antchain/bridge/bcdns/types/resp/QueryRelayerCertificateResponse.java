@@ -17,11 +17,13 @@
 package com.alipay.antchain.bridge.bcdns.types.resp;
 
 import com.alipay.antchain.bridge.commons.bcdns.AbstractCrossChainCertificate;
+import lombok.AllArgsConstructor;
 import lombok.Getter;
 import lombok.Setter;
 
 @Getter
 @Setter
+@AllArgsConstructor
 public class QueryRelayerCertificateResponse {
     private AbstractCrossChainCertificate certificate;
 }
