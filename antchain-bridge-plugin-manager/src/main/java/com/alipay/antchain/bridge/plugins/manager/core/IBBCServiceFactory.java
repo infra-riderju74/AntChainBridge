@@ -19,9 +19,12 @@ package com.alipay.antchain.bridge.plugins.manager.core;
 import java.util.List;
 
 import com.alipay.antchain.bridge.plugins.spi.bbc.IBBCService;
+import org.slf4j.Logger;
 
 public interface IBBCServiceFactory {
     IBBCService create();
+
+    IBBCService create(Logger logger);
 
     List<String> products();
 }
